@@ -11,6 +11,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
+import com.azwin.restapi_training.View.PostListScreen
 import com.azwin.restapi_training.ui.theme.RESTAPItrainingTheme
 
 class MainActivity : ComponentActivity() {
@@ -19,11 +20,11 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             RESTAPItrainingTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
+                Scaffold(modifier = Modifier.fillMaxSize()) {
+                    PostListScreen(
+                        paddingValues = it,
+
+                        )
                 }
             }
         }
